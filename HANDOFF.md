@@ -1,14 +1,10 @@
-# Hướng dẫn dev: màn loading khi mở mini app (Option A)
-
 - **Demo bấm thử:** https://mvu2501.github.io/loading-demo/
 - **Code demo:** `index.html` (HTML/CSS/JS thuần). Mọi thông số dưới đây lấy từ file này.
 - Kích thước tham chiếu: màn hình **390 × 844 pt**. Font: **Be Vietnam Pro**.
 
-> Demo chỉ là prototype. Code vẽ Option B (vòng xoay) và D (3 chấm) vẫn còn trong `index.html` nhưng không dùng, khi làm thật có thể bỏ qua.
-
 ---
 
-## 1. Luồng tổng quát
+## 1. Mô tả
 
 ```
 Trang chủ app Driver ──bấm icon dịch vụ──▶ Loading 1 ──▶ Loading 2 ──▶ Màn chính mini app
@@ -61,11 +57,11 @@ Loading 1 **không có** thanh loading.
 
 ---
 
-## 4. Loading 2 (mini app hiển thị): Option A
+## 4. Loading 2 (mini app hiển thị)
 
 Bố cục giữ nguyên như cuối Loading 1, không có hiệu ứng bay. Màn này thêm 2 hiệu ứng:
 
-**a) Thanh chạy ngang (Option A)**
+**a) Thanh chạy ngang**
 - Rãnh: 64 × 3, bo góc 2, màu `#EDEFEE`.
 - Đoạn chạy: rộng 40% rãnh (≈ 25.6), cao 3, bo góc 2, màu `#1A9E5C`.
 - Chuyển động: `translateX(-100%)` → `translateX(250%)` (tính theo độ rộng đoạn chạy), **1.200 ms**, `ease-in-out`, lặp vô hạn. Đoạn chạy bị cắt trong rãnh (`overflow: hidden`).

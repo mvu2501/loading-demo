@@ -1,9 +1,9 @@
 # Demo loading mini app
 
-Prototype trang loading khi mở mini app từ app Driver (Option A, chế độ Trang chủ / Loading 1 / Loading 2).
+Prototype trang loading khi mở mini app từ app Driver (chế độ Trang chủ / Loading 1 / Loading 2).
 
 - Xem demo: https://mvu2501.github.io/loading-demo/
-- **Dev: đọc [HANDOFF.md](HANDOFF.md)** để có thông số chi tiết (kích thước, màu, thời gian, hiệu ứng).
+- **Dev: xem tab Handoff trên trang demo hoặc [HANDOFF.md](HANDOFF.md)** để có thông số chi tiết (kích thước, màu, thời gian, hiệu ứng).
 
 ## Chạy thử trên máy
 Mở `index.html` bằng trình duyệt, hoặc trong thư mục này chạy:
