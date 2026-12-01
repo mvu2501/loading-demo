@@ -135,7 +135,7 @@ function open(k,o){clear();key=k;origin=o||null;enter=true;sheet=false;screen='l
 function home(){clear();screen='home';sheet=false;render()}
 let mode='flow';
 const doc=document.getElementById('doc');let docLoaded=false;
-function loadDoc(){if(docLoaded)return;docLoaded=true;fetch('HANDOFF.md').then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{doc.innerHTML=window.marked?marked.parse(t):'<pre>'+t.replace(/</g,'&lt;')+'</pre>'}).catch(()=>{docLoaded=false;doc.innerHTML='<p>Không tải được hướng dẫn. Xem tại <a href="https://github.com/mvu2501/loading-demo/blob/main/HANDOFF.md">GitHub</a>.</p>'})}
+function loadDoc(){if(docLoaded)return;docLoaded=true;fetch('HANDOFF.md',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{doc.innerHTML=window.marked?marked.parse(t):'<pre>'+t.replace(/</g,'&lt;')+'</pre>'}).catch(()=>{docLoaded=false;doc.innerHTML='<p>Không tải được hướng dẫn. Xem tại <a href="https://github.com/mvu2501/loading-demo/blob/main/HANDOFF.md">GitHub</a>.</p>'})}
 function setMode(m){mode=m;document.querySelectorAll('.mode').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===m));
   clear();sheet=false;
   const d=m==='doc';doc.hidden=!d;document.getElementById('view').hidden=d;if(d){loadDoc();return}
