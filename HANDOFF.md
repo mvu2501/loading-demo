@@ -16,7 +16,7 @@ Demo: https://mvu2501.github.io/loading-demo/ · Source: `index.html` · Frame 3
 | Stack | Cột dọc, căn giữa, gap 20, padding-bottom 40 |
 | Icon | 128 × 128 |
 | Title | 20 / 700 / `#1C1C1A` |
-| Subtitle | "Đang mở dịch vụ…" 14 / 400 / `#5E5D58`, cách title 6 |
+| Subtitle | "Đang mở dịch vụ…" 14 / 400 / `#5E5D58`, margin-top −4 (ngay dưới title) |
 | Progress slot | 64 × 3, margin-top −4 (Loading 1 vẫn giữ chỗ nhưng để trống) |
 
 ## 3. Loading 1: motion

@@ -52,7 +52,7 @@ h1{font-size:clamp(26px,3vw,38px);line-height:1.08;margin:0;text-wrap:balance;fo
 .load{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;padding-bottom:40px}
 .ico{position:relative;width:128px;height:128px;display:grid;place-items:center}
 .ico img{width:128px;height:128px}
-.name{font-size:20px;font-weight:700}.desc{font-size:14px;color:#5E5D58}
+.name{font-size:20px;font-weight:700}.desc{font-size:14px;color:#5E5D58;margin-top:-4px}
 .enter .txt{animation:rise .32s .14s cubic-bezier(.2,.8,.2,1) both}
 @keyframes rise{from{opacity:0;transform:translateY(8px)}}
 .track{width:64px;height:3px;margin-top:-4px;position:relative}
@@ -111,7 +111,7 @@ function render(){
     const two=screen==='load2';
     const bar=two?'<div class="bar"><i></i></div>':'';
     const shine=two?`<div class="shine" style="-webkit-mask-image:url(img/${IMG[key]}.png);mask-image:url(img/${IMG[key]}.png)"></div>`:'';
-    const en=enter;h=`${en?'<img class="full" src="img/home.png" alt="" style="position:absolute;inset:0"><div class="layer" style="background:#fff;animation:fade .22s ease-out both"></div>':'<div class="layer" style="background:#fff"></div>'}<div class="layer load${en?' enter':''}"><div class="ico"><img id="flyico" src="img/${IMG[key]}.png" alt="">${shine}</div><div class="txt" style="display:flex;flex-direction:column;align-items:center;gap:6px"><div class="name">${N[key]}</div><div class="desc">Đang mở dịch vụ…</div></div><div class="track">${bar}</div></div>`;
+    const en=enter;h=`${en?'<img class="full" src="img/home.png" alt="" style="position:absolute;inset:0"><div class="layer" style="background:#fff;animation:fade .22s ease-out both"></div>':'<div class="layer" style="background:#fff"></div>'}<div class="layer load${en?' enter':''}"><div class="ico"><img id="flyico" src="img/${IMG[key]}.png" alt="">${shine}</div><div class="txt" style="display:flex;flex-direction:column;align-items:center"><div class="name">${N[key]}</div><div class="desc">Đang mở dịch vụ…</div></div><div class="track">${bar}</div></div>`;
   }else if(key==='vi'){
     h=`<div class="layer" style="animation:fade .3s"><img class="full" src="img/vsmart.png" alt="Ví VinPay"><button class="hot" data-back="1" aria-label="Quay lại" style="${pos([8,48,48,48])}"></button></div>`;
   }else{
