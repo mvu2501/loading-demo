@@ -14,7 +14,7 @@ Demo: https://mvu2501.github.io/loading-demo/ · Source: `index.html` · Frame 3
 |---|---|
 | Background | `#FFFFFF` |
 | Stack | Cột dọc, căn giữa, gap 20, padding-bottom 40 |
-| Icon | 140 × 140 |
+| Icon | 128 × 128 |
 | Title | 20 / 700 / `#1C1C1A` |
 | Subtitle | "Đang mở dịch vụ…" 14 / 400 / `#5E5D58`, cách title 6 |
 | Progress slot | 64 × 3, margin-top −4 (Loading 1 vẫn giữ chỗ nhưng để trống) |
@@ -24,7 +24,7 @@ Demo: https://mvu2501.github.io/loading-demo/ · Source: `index.html` · Frame 3
 | Target | Animation | Duration | Easing |
 |---|---|---|---|
 | Background | opacity 0 → 1 | 220 ms | ease-out |
-| Icon | bay từ icon trên home: `translate(dx,dy) scale(k)` → identity, với `k = homeIconSize / (140 × 0.82)` | 480 ms | `cubic-bezier(.25,.8,.25,1)` |
+| Icon | bay từ icon trên home: `translate(dx,dy) scale(k)` → identity, với `k = homeIconSize / (128 × 0.82)` | 480 ms | `cubic-bezier(.25,.8,.25,1)` |
 | Icon | opacity 0 → 1 | 300 ms | ease-out |
 | Text | translateY 8 → 0, opacity 0 → 1, delay 140 ms | 320 ms | `cubic-bezier(.2,.8,.2,1)` |
 
@@ -35,7 +35,7 @@ Bố cục giữ nguyên như cuối Loading 1, không có hiệu ứng bay.
 | Target | Spec |
 |---|---|
 | Progress bar | Track `#EDEFEE`, radius 2. Thumb rộng 40% track, màu `#1A9E5C`, `translateX(-100% → 250%)`, 1200 ms ease-in-out, loop, cắt trong track. Fade in 200 ms. |
-| Icon shine | Overlay 140 × 140, mask bằng chính hình icon. `linear-gradient(110deg, transparent 38%, rgba(255,255,255,.75) 50%, transparent 62%)`, size 250%. Dải sáng chạy từ phải sang trái (position 100% → 0%) trong 66% đầu chu kỳ, phần còn lại đứng yên. Chu kỳ 1800 ms ease-in-out, loop. |
+| Icon shine | Overlay 128 × 128, mask bằng chính hình icon. `linear-gradient(110deg, transparent 38%, rgba(255,255,255,.75) 50%, transparent 62%)`, size 250%. Dải sáng chạy từ phải sang trái (position 100% → 0%) trong 66% đầu chu kỳ, phần còn lại đứng yên. Chu kỳ 1800 ms ease-in-out, loop. |
 
 ## 5. Reduce Motion
 
